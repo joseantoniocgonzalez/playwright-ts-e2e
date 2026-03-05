@@ -24,7 +24,7 @@
     "@typescript-eslint/parser": "^8.56.1",
     "eslint": "^8.57.1",
     "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-playwright": "^2.7.1",
+    "eslint-plugin-playwright": "^2.9.0",
     "prettier": "^3.8.1",
     "typescript": "^5.9.3"
   }
