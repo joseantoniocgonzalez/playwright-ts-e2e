@@ -87,7 +87,7 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         if: always()
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       - name: Fail job if regression failed
         if: steps.regression.outputs.exit_code != '0'
